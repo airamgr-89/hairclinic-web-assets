@@ -1,0 +1,10 @@
+{
+  "activa": true,
+  "titulo": "Tu regalo de Navidad",
+  "destacado": "$10 de descuento",
+  "texto": "en cualquier Alisado Premium y un regalo sorpresa en tu cita. Válido hasta el 23 de diciembre, en las 4 sucursales.",
+  "boton": "Quiero mi regalo",
+  "enlace": "#agendar",
+  "desde": "2026-12-01",
+  "hasta": "2026-12-23"
+}
